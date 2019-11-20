@@ -1,6 +1,7 @@
 Welcome to the Loja-Faria wiki!
 
 20/11
+
       Worked on the web services project, not yet integrated with online version;
 
       Added methods to the webservice as well the Data library to be used by the web service;
@@ -8,6 +9,7 @@ Welcome to the Loja-Faria wiki!
       Changed all use of Data library in Loja;
 
 21/11
+
       Add functionality to the shop controller, calling the web service to make the purchase;
 
       Receive the response on the dashboard and display it as a notification;
