@@ -1,0 +1,1 @@
+## Default footer Use only for personal agenda, no real monetary purchases are occurring. For more information, send an email to rica98@sapo.pt
