@@ -13,6 +13,12 @@ Welcome to the Loja-Faria wiki!
       Add functionality to the shop controller, calling the web service to make the purchase;
 
       Receive the response on the dashboard and display it as a notification;
+
+22/11
+
+      Implemented new names and rearanjed all calls to the web service, still yet to connect all. Web service returns no
+        product yet.
+
 01/12
 
       Add more products to the dbtable;
