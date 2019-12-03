@@ -19,23 +19,5 @@ Welcome to the Loja-Faria wiki!
       Implemented new names and rearanjed all calls to the web service, still yet to connect all. Web service returns no
         product yet.
 
-01/12
-
-      Add more products to the dbtable;
-
-      Display the bd table in realtime on the dashboard, non editable. (YET);
-
-      Make updated to the dbtable while purchasing products (by purchasing, i mean the event when clicking the buy 
-          products in ShopController);
-
-10/12
-
-      Display all transactions made on dbtable. (table history, or purchase history);
-
-10-14/12 
-
-      Testing;
-
-15/12
-
-      PHASE1---DONE! (PRESENTATION AND REVIEW);
+3/12
+       Web Api working correctly. Shop is getting product information trough http requests. :)
