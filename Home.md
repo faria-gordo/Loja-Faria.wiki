@@ -24,4 +24,4 @@ Welcome to the Loja-Faria wiki!
 
 13/12
 
-     Minor error on handling strings in the store controllers, all fixed. Next step send the shopping cart using the WebApi.
+     Minor error on handling strings in the store controllers, all fixed. Started on calling the final store action to call web api but having issues with javascript, usual...
