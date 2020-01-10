@@ -25,3 +25,6 @@ Welcome to the Loja-Faria wiki!
 13/12
 
      Minor error on handling strings in the store controllers, all fixed. Started on calling the final store action to call web api but having issues with javascript, usual...
+
+10/12
+     Fixed issue calling Cart rest web service. Carts now flow to the dashboard. Yet to implement ajax refresh on the cart table. Not forgetting to implement log system as having only services may have loss of information.
