@@ -29,5 +29,5 @@ Welcome to the Loja-Faria wiki!
 
 10/12
       
-Fixed issue calling Cart rest web service. Carts now flow to the dashboard. Yet to implement ajax refresh on the 
+      Fixed issue calling Cart rest web service. Carts now flow to the dashboard. Yet to implement ajax refresh on the 
       cart table. Not forgetting to implement log system as having only services may have loss of information.
