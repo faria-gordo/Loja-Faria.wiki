@@ -20,7 +20,8 @@ Welcome to the Loja-Faria wiki!
         product yet.
 
 3/12
-       Web Api working correctly. Shop is getting product information trough http requests.
+       
+     Web Api working correctly. Shop is getting product information trough http requests.
 
 13/12
 
