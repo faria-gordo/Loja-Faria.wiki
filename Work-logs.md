@@ -36,3 +36,7 @@ Welcome to the Loja-Faria wiki!
 11/02 e 12/12
 
       Added authentication control and login page to the web application. Still left to add table of users to dashboard. 
+
+17/02
+
+      Authentication now haves password recovery through email.
