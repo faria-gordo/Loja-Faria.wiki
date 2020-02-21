@@ -33,9 +33,13 @@ Welcome to the Loja-Faria wiki!
       Fixed issue calling Cart rest web service. Carts now flow to the dashboard. Yet to implement ajax refresh on the 
       cart table. Not forgetting to implement log system as having only services may have loss of information.
 
-11/02 e 12/12
+11/02 e 12/02
 
-      Added authentication control and login page to the web application. Still left to add table of users to dashboard. 
+      Added authentication control and login page to the web application. Still left to add table of users to dashboard.
+
+15/02
+
+      CI/CD to azure. Deployed new website version and dashboard can now add products.
 
 17/02
 
